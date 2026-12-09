@@ -14,8 +14,6 @@ I enjoy working with **Python, Aiogram, Node.js, JavaScript**, and integrating *
   <img src="https://img.shields.io/badge/PYTHON-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/AIOGRAM-0D1117?style=for-the-badge&logo=telegram&logoColor=2CA5E0" alt="Aiogram" />
   <img src="https://img.shields.io/badge/JAVASCRIPT-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/NODE.JS-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
   <img src="https://img.shields.io/badge/TON-0D1117?style=for-the-badge&logo=ton&logoColor=0098EA" alt="TON" />
   <img src="https://img.shields.io/badge/VERCEL-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
